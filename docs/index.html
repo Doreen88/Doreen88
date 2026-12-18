@@ -9,7 +9,7 @@
 <meta property="og:title" content="Doreen88 · Independent Developer">
 <meta property="og:description" content="独立开发者，把日常里的小需求，做成安静、好用、有质感的产品。">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322D3EE'/%3E%3Cstop offset='1' stop-color='%238B5CF6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%23070C1A'/%3E%3Cpath d='M32 10 50 20.5v21L32 52 14 41.5v-21z' fill='none' stroke='url(%23g)' stroke-width='2.4'/%3E%3Ctext x='32' y='38' text-anchor='middle' font-family='monospace' font-weight='700' font-size='18' fill='%23E0F2FE'%3ED8%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="avatar-160.png">
 <link rel="preload" href="fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/notosc.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -75,6 +75,7 @@ button{font:inherit}
 .nav.scrolled{background:rgba(5,8,15,.78);box-shadow:0 12px 40px rgba(2,6,20,.45)}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
 .brand svg{width:34px;height:34px;display:block}
+.brand-av{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px rgba(125,211,252,.5),0 0 14px rgba(34,211,238,.32)}
 .brand b{font-family:var(--font-d);font-weight:700;font-size:16px;letter-spacing:.01em}
 .brand span{font-family:var(--font-m);font-size:11px;color:var(--dim);letter-spacing:.08em}
 .nav-links{display:flex;align-items:center;gap:4px}
@@ -127,6 +128,10 @@ section{position:relative}
 .emblem .ring1{animation:spin 16s linear infinite;transform-origin:32px 32px}
 .emblem .ring2{animation:spinR 24s linear infinite;transform-origin:32px 32px}
 .emblem .halo{animation:halo 4.5s ease-in-out infinite}
+.emblem .em-av{position:absolute;left:5px;top:5px;width:54px;height:54px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px rgba(125,211,252,.55),0 0 20px rgba(34,211,238,.4)}
+.emblem .em-ring{position:absolute;border-radius:50%;pointer-events:none}
+.emblem .em-ring.r1{inset:0;border:1px dashed rgba(125,211,252,.55);animation:spin 18s linear infinite}
+.emblem .em-ring.r2{inset:3px;border:1.2px solid transparent;border-top-color:rgba(244,114,182,.85);border-right-color:rgba(167,139,250,.55);animation:spinR 9s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes spinR{to{transform:rotate(-360deg)}}
 @keyframes halo{50%{opacity:.9}}
@@ -442,14 +447,7 @@ footer{margin-top:clamp(72px,9vw,120px);border-top:1px solid rgba(255,255,255,.0
 
 <header class="nav" id="nav">
   <a class="brand" href="#home" aria-label="Doreen88 · 回到顶部">
-    <svg viewBox="0 0 64 64" aria-hidden="true">
-      <defs>
-        <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-        <linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A5F3FC"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient>
-      </defs>
-      <path d="M32 8 51.5 19.2v23.6L32 54 12.5 42.8V19.2z" fill="url(#lg1)" fill-opacity=".22" stroke="url(#lg2)" stroke-width="1.6" stroke-linejoin="round"/>
-      <text x="32" y="38" text-anchor="middle" font-family="JBMono, monospace" font-weight="700" font-size="16" fill="#E0F2FE">D8</text>
-    </svg>
+    <img class="brand-av" src="avatar-160.png" alt="" width="34" height="34">
     <b>Doreen88</b>
     <span>/ independent dev</span>
   </a>
@@ -475,16 +473,9 @@ footer{margin-top:clamp(72px,9vw,120px);border-top:1px solid rgba(255,255,255,.0
         <div class="hero-copy">
           <div class="eyebrow">
             <div class="emblem" aria-hidden="true">
-              <svg viewBox="0 0 64 64">
-                <circle class="halo" cx="32" cy="32" r="27" fill="#22D3EE" opacity=".14" style="filter:blur(10px)"/>
-                <g class="ring1"><circle cx="32" cy="32" r="25" fill="none" stroke="#22D3EE" stroke-opacity=".65" stroke-width="1.2" stroke-dasharray="3 7"/></g>
-                <g class="ring2"><circle cx="32" cy="32" r="20" fill="none" stroke="#A78BFA" stroke-opacity=".55" stroke-width="1" stroke-dasharray="18 10"/></g>
-                <path d="M32 15 46.7 23.5v17L32 49 17.3 40.5v-17z" fill="url(#lg1)" fill-opacity=".3" stroke="url(#lg2)" stroke-width="1.3" stroke-linejoin="round"/>
-                <text x="32" y="37" text-anchor="middle" font-family="JBMono, monospace" font-size="12" font-weight="700" fill="#E0F2FE">D8</text>
-                <circle cx="32" cy="7" r="2.4" fill="#F472B6" style="filter:drop-shadow(0 0 4px #F472B6)">
-                  <animateTransform attributeName="transform" type="rotate" from="0 32 32" to="360 32 32" dur="5s" repeatCount="indefinite"/>
-                </circle>
-              </svg>
+              <span class="em-ring r1"></span>
+              <span class="em-ring r2"></span>
+              <img class="em-av" src="avatar-160.png" alt="" width="54" height="54">
             </div>
             <div class="eyebrow-text">
               <b><i></i>INDEPENDENT DEVELOPER</b>
