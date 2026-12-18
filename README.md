@@ -63,7 +63,7 @@
 ## 一些数字 · By the Numbers
 
 <p align="center">
-  <img src="assets/telemetry.svg?v=2" width="100%" alt="44 commits · 2 public repos · 3 ledger modes · 1 PWA file" />
+  <img src="assets/telemetry.svg?v=2" width="100%" alt="44+ commits · 2 public repos · 3 ledger modes · 1 PWA file" />
 </p>
 
 <p align="center">
