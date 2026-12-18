@@ -59,6 +59,10 @@
   <filter id="pchipShadow" x="-40%" y="-40%" width="180%" height="200%">
     <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#02040C" flood-opacity="0.55"/>
   </filter>
+  <filter id="pdotGlow" x="-300%" y="-300%" width="700%" height="700%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
   <radialGradient id="pscreen" cx="0.5" cy="0" r="1">
     <stop offset="0" stop-color="#16224A"/>
     <stop offset="0.6" stop-color="#0C1328"/>
@@ -93,16 +97,30 @@
     <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
     <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
+  <linearGradient id="pscan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="psweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+  </linearGradient>
   <linearGradient id="phr" x1="0" y1="0" x2="1" y2="0">
     <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
     <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.22"/>
     <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="pframe" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.45"/>
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.55"/>
     <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
-    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.45"/>
   </linearGradient>
+  <filter id="pcomet" x="-300%" y="-300%" width="700%" height="700%">
+    <feGaussianBlur stdDeviation="2.6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
   <clipPath id="pframeClip"><rect width="1200" height="420" rx="28"/></clipPath>
   <clipPath id="pscreenClip"><rect x="80" y="32" width="180" height="356" rx="27"/></clipPath>
 </defs>
@@ -119,6 +137,13 @@
 
   <g><circle cx="673.97" cy="407.38" r="1.82" fill="#E0F2FE" opacity="0.24"><animate attributeName="opacity" values="0.24;0.85;0.24" dur="5.54s" begin="-3.94s" repeatCount="indefinite"/></circle><circle cx="662.96" cy="268.56" r="0.72" fill="#E0F2FE" opacity="0.18"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="4.26s" begin="-3.66s" repeatCount="indefinite"/></circle><circle cx="959.63" cy="255.27" r="1.75" fill="#E0F2FE" opacity="0.17"><animate attributeName="opacity" values="0.17;0.85;0.17" dur="3.36s" begin="-0.03s" repeatCount="indefinite"/></circle><circle cx="216.79" cy="72.57" r="1.66" fill="#E0F2FE" opacity="0.18"><animate attributeName="opacity" values="0.18;0.85;0.18" dur="5.24s" begin="-4.68s" repeatCount="indefinite"/></circle><circle cx="984.79" cy="340.27" r="1.83" fill="#E0F2FE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="4.75s" begin="-4.41s" repeatCount="indefinite"/></circle><circle cx="254.84" cy="245.35" r="1.72" fill="#E0F2FE" opacity="0.12"><animate attributeName="opacity" values="0.12;0.85;0.12" dur="4.75s" begin="-1.05s" repeatCount="indefinite"/></circle><circle cx="1107.46" cy="256.98" r="1.82" fill="#E0F2FE" opacity="0.22"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="4.83s" begin="-2.55s" repeatCount="indefinite"/></circle><circle cx="335.73" cy="23" r="1.79" fill="#E0F2FE" opacity="0.22"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="6.8s" begin="-1.45s" repeatCount="indefinite"/></circle><circle cx="211.52" cy="193.18" r="1.86" fill="#E0F2FE" opacity="0.14"><animate attributeName="opacity" values="0.14;0.85;0.14" dur="5.64s" begin="-4.08s" repeatCount="indefinite"/></circle><circle cx="1010.68" cy="396.45" r="1.82" fill="#E0F2FE" opacity="0.22"><animate attributeName="opacity" values="0.22;0.85;0.22" dur="5.32s" begin="-0.19s" repeatCount="indefinite"/></circle><circle cx="138.82" cy="19.98" r="0.75" fill="#E0F2FE" opacity="0.26"><animate attributeName="opacity" values="0.26;0.85;0.26" dur="4.18s" begin="-3.84s" repeatCount="indefinite"/></circle><circle cx="784.7" cy="192.36" r="1.02" fill="#E0F2FE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="3.61s" begin="-3.27s" repeatCount="indefinite"/></circle><circle cx="1048.95" cy="351.98" r="1.24" fill="#E0F2FE" opacity="0.2"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="6.03s" begin="-2.35s" repeatCount="indefinite"/></circle><circle cx="130.98" cy="146.58" r="1.58" fill="#E0F2FE" opacity="0.21"><animate attributeName="opacity" values="0.21;0.85;0.21" dur="6.42s" begin="-3.13s" repeatCount="indefinite"/></circle><circle cx="147.09" cy="125.91" r="1.47" fill="#E0F2FE" opacity="0.15"><animate attributeName="opacity" values="0.15;0.85;0.15" dur="4.23s" begin="-1.94s" repeatCount="indefinite"/></circle><circle cx="1041.66" cy="85.48" r="1.46" fill="#E0F2FE" opacity="0.16"><animate attributeName="opacity" values="0.16;0.85;0.16" dur="5.02s" begin="-1.86s" repeatCount="indefinite"/></circle><circle cx="703.62" cy="326.27" r="1.69" fill="#E0F2FE" opacity="0.23"><animate attributeName="opacity" values="0.23;0.85;0.23" dur="6.95s" begin="-5.22s" repeatCount="indefinite"/></circle><circle cx="209.89" cy="353.29" r="1.13" fill="#E0F2FE" opacity="0.23"><animate attributeName="opacity" values="0.23;0.85;0.23" dur="4.17s" begin="-1.22s" repeatCount="indefinite"/></circle><circle cx="1182.23" cy="362.42" r="1.12" fill="#E0F2FE" opacity="0.25"><animate attributeName="opacity" values="0.25;0.85;0.25" dur="6.51s" begin="-5.27s" repeatCount="indefinite"/></circle><circle cx="280.53" cy="173.72" r="1.17" fill="#E0F2FE" opacity="0.13"><animate attributeName="opacity" values="0.13;0.85;0.13" dur="4.26s" begin="-0.27s" repeatCount="indefinite"/></circle><circle cx="476.82" cy="365.27" r="0.89" fill="#E0F2FE" opacity="0.26"><animate attributeName="opacity" values="0.26;0.85;0.26" dur="4.98s" begin="-3.68s" repeatCount="indefinite"/></circle><circle cx="415.09" cy="131.92" r="1.39" fill="#E0F2FE" opacity="0.2"><animate attributeName="opacity" values="0.2;0.85;0.2" dur="6.49s" begin="-3.9s" repeatCount="indefinite"/></circle></g>
   <rect width="1200" height="420" fill="url(#pvignette)"/>
+
+  <!-- holo rings behind phone -->
+  <g>
+    <g opacity="0.55"><animateTransform attributeName="transform" type="rotate" from="0 170 210" to="360 170 210" dur="34s" repeatCount="indefinite"/><circle cx="170" cy="210" r="152" fill="none" stroke="#FBBF24" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 10"/></g>
+    <g opacity="0.4"><animateTransform attributeName="transform" type="rotate" from="360 170 210" to="0 170 210" dur="48s" repeatCount="indefinite"/><circle cx="170" cy="210" r="180" fill="none" stroke="#A78BFA" stroke-opacity="0.18" stroke-width="1" stroke-dasharray="1 14"/></g>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 170 210" to="360 170 210" dur="11s" repeatCount="indefinite"/><circle cx="170" cy="210" r="152" fill="none" stroke="#FBBF24" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="46 909"/></g>
+  </g>
 
   <!-- glow behind phone -->
   <ellipse cx="170" cy="214" rx="180" ry="196" fill="url(#pgAmber)" filter="url(#pblur40)">
@@ -139,6 +164,10 @@
           <rect x="0" y="0" width="46" height="420" fill="url(#psheen)"/>
         </g>
       </g>
+      <!-- vertical scanline -->
+      <rect x="80" y="32" width="180" height="26" fill="url(#pscan)">
+        <animate attributeName="y" values="32;388" dur="4.6s" repeatCount="indefinite"/>
+      </rect>
       <!-- dynamic island -->
       <rect x="142" y="42" width="56" height="15" rx="7.5" fill="#03060F"/>
       <text x="94" y="54" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#E2E8F0">9:41</text>
@@ -197,6 +226,8 @@
   <g transform="translate(56 122) scale(0.7)" opacity="0.8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="1.1s" repeatCount="indefinite"/><path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FDE68A"/></g>
   <g transform="translate(304 312) scale(0.75)" opacity="0.8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.9s" begin="0.7s" repeatCount="indefinite"/><path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FDE68A"/></g>
   <g transform="translate(730 72) scale(0.65)" opacity="0.8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.4s" begin="1.6s" repeatCount="indefinite"/><path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FDE68A"/></g>
+  <g transform="translate(1150 132) scale(0.7)" opacity="0.8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.1s" begin="0.5s" repeatCount="indefinite"/><path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FDE68A"/></g>
+  <g transform="translate(700 236) scale(0.55)" opacity="0.8"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.7s" begin="2.1s" repeatCount="indefinite"/><path d="M0 -7 L1.8 -1.8 L7 0 L1.8 1.8 L0 7 L-1.8 1.8 L-7 0 L-1.8 -1.8 Z" fill="#FDE68A"/></g>
 
   <!-- ===== right: copy ===== -->
   <g>
@@ -207,7 +238,19 @@
     </circle>
     <text x="364" y="97" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="14" font-weight="600" letter-spacing="2.4" fill="#FCD34D">FEATURED PROJECT · 代表项目</text>
 
-    <text x="338" y="168" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="54" font-weight="800" fill="#FBBF24" opacity="0.4" filter="url(#psoftGlow)">拾记账本</text>
+    <!-- live preview pill -->
+    <g>
+      <rect x="1036" y="42" width="124" height="30" rx="15" fill="#0E1730" fill-opacity="0.92" stroke="#FFFFFF" stroke-opacity="0.16"/>
+      <circle cx="1052" cy="57" r="3.2" fill="#34D399">
+        <animate attributeName="opacity" values="0.35;1;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="1062" y="61" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="10" font-weight="700" letter-spacing="1" fill="#A7F3D0">LIVE PREVIEW</text>
+    </g>
+
+    <text x="338" y="168" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="54" font-weight="800" fill="#FBBF24" filter="url(#psoftGlow)">
+      <animate attributeName="opacity" values="0.25;0.55;0.25" dur="4.5s" repeatCount="indefinite"/>
+      拾记账本
+    </text>
     <text x="338" y="168" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="54" font-weight="800" fill="url(#ptitle)">拾记账本</text>
     <text x="574" y="166" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="24" font-weight="600" letter-spacing="1.5" fill="#93A4C4">Shi Ledger</text>
 
@@ -220,6 +263,21 @@
 
     <text x="340" y="346" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#A5B4D4"><tspan>Node.js 22</tspan><tspan fill="#FBBF24">  ·  </tspan><tspan>node:sqlite</tspan><tspan fill="#FBBF24">  ·  </tspan><tspan>Single-file PWA</tspan><tspan fill="#FBBF24">  ·  </tspan><tspan>iOS Safe Area</tspan></text>
   </g>
+
+  <!-- light sweep across the card -->
+  <g transform="skewX(-18)">
+    <rect x="-360" y="-90" width="150" height="620" fill="url(#psweep)">
+      <animate attributeName="x" values="-360;1660" dur="9s" begin="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g fill="none" stroke="#FCD34D" stroke-opacity="0.32" stroke-width="1.4" stroke-linecap="round">
+  <path d="M 16 38 V 28 A 12 12 0 0 1 28 16 H 38"/>
+  <path d="M 1162 16 H 1172 A 12 12 0 0 1 1184 28 V 38"/>
+  <path d="M 1184 382 V 392 A 12 12 0 0 1 1172 404 H 1162"/>
+  <path d="M 38 404 H 28 A 12 12 0 0 1 16 392 V 382"/>
+</g>
 </g>
 <rect x="0.5" y="0.5" width="1199" height="419" rx="27.5" stroke="url(#pframe)" stroke-width="1"/>
+<circle r="2.4" fill="#FEF3C7" filter="url(#pcomet)"><animateMotion dur="8s" repeatCount="indefinite" path="M 28 0.8 H 1172 A 27.2 27.2 0 0 1 1199.2 28 V 392 A 27.2 27.2 0 0 1 1172 419.2 H 28 A 27.2 27.2 0 0 1 0.8 392 V 28 A 27.2 27.2 0 0 1 28 0.8 Z"/></circle>
 </svg>

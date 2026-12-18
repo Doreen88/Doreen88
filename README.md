@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Doreen88 — Independent Developer · 独立开发者" />
+  <img src="assets/hero.svg?v=2" width="100%" alt="Doreen88 — Independent Developer · 独立开发者" />
 </p>
 
 ## 关于我 · About Me
@@ -17,7 +17,7 @@
 > Also learning Java and front-end engineering — writing code, keeping notes, and sweating the details. I believe in restrained design, clean code, and motion that feels just right.
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 ## 正在做的事 · What I'm Up To
@@ -27,13 +27,13 @@
 | **拾记账本**<br/>Multi-scenario bookkeeping PWA | [**Java & Front-end**](https://github.com/Doreen88/java-journey)<br/>Basics, notes & practice | **Self-hosting**<br/>Cloud sync & always-on access |
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 ## 代表项目 · Featured Project
 
 <p align="center">
-  <img src="assets/project.svg" width="100%" alt="拾记账本 Shi Ledger — a bookkeeping PWA for individuals, couples and families" />
+  <img src="assets/project.svg?v=2" width="100%" alt="拾记账本 Shi Ledger — a bookkeeping PWA for individuals, couples and families" />
 </p>
 
 **拾记账本 · Shi Ledger** —— 个人、情侣、家庭三种账本场景的记账 PWA；Node.js 22 + node:sqlite 后端，单文件前端，为 iPhone 与 iOS 安全区做了细致适配。
@@ -41,17 +41,33 @@
 *A bookkeeping PWA for individuals, couples and families — Node.js 22 + node:sqlite back end, single-file front end, tuned for iPhone and iOS safe areas.*
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 ## 技术栈 · Tech Stack
 
 <p align="center">
-  <img src="assets/marquee.svg" width="100%" alt="Java · JavaScript · Node.js · SQLite · HTML5 · CSS3 · Python · PWA · REST API · Git · GitHub" />
+  <img src="assets/marquee.svg?v=2" width="100%" alt="Java · JavaScript · Node.js · SQLite · HTML5 · CSS3 · Python · PWA · REST API · Git · GitHub" />
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
+</p>
+
+## 终端里的我 · In the Terminal
+
+<p align="center">
+  <img src="assets/terminal.svg?v=2" width="100%" alt="Terminal — whoami: Doreen88, independent developer; focus: 拾记账本; stack: Node.js 22, node:sqlite, Single-file PWA, Java, Front-end" />
+</p>
+
+## 一些数字 · By the Numbers
+
+<p align="center">
+  <img src="assets/telemetry.svg?v=2" width="100%" alt="44 commits · 2 public repos · 3 ledger modes · 1 PWA file" />
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 ## 贡献足迹 · Contributions
@@ -65,7 +81,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/divider.svg" width="100%" alt="" />
+  <img src="assets/divider.svg?v=2" width="100%" alt="" />
 </p>
 
 <p align="center"><sub>Thanks for stopping by · 感谢路过 ✦</sub></p>

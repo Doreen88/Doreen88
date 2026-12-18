@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none">
+<defs>
+  <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#050913"/>
+    <stop offset="0.5" stop-color="#0A1020"/>
+    <stop offset="1" stop-color="#070C1A"/>
+  </linearGradient>
+  <linearGradient id="tframe" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0.45"/>
+  </linearGradient>
+  <linearGradient id="tsweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.42"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="tscanbar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.07"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="tscan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.022"/>
+  </pattern>
+  <radialGradient id="tgCyan" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.34"/>
+    <stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tgViolet" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.34"/>
+    <stop offset="0.6" stop-color="#8B5CF6" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="tblur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="tdot" x="-300%" y="-300%" width="700%" height="700%">
+    <feGaussianBlur stdDeviation="2.4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="tcl0"><rect x="86" y="92" width="0" height="30"><animate attributeName="width" values="0;0;62.1;62.1" keyTimes="0;0.0119;0.0643;1" dur="21s" repeatCount="indefinite"/></rect></clipPath><clipPath id="tcl1"><rect x="86" y="152" width="0" height="30"><animate attributeName="width" values="0;0;127.55;127.55" keyTimes="0;0.2214;0.2738;1" dur="21s" repeatCount="indefinite"/></rect></clipPath><clipPath id="tcl2"><rect x="86" y="212" width="0" height="30"><animate attributeName="width" values="0;0;118.2;118.2" keyTimes="0;0.431;0.4833;1" dur="21s" repeatCount="indefinite"/></rect></clipPath><clipPath id="tcl3"><rect x="86" y="272" width="0" height="30"><animate attributeName="width" values="0;0;193;193" keyTimes="0;0.6405;0.6929;1" dur="21s" repeatCount="indefinite"/></rect></clipPath>
+  <clipPath id="tframeClip"><rect width="1200" height="380" rx="28"/></clipPath>
+</defs>
+
+<g clip-path="url(#tframeClip)">
+  <rect width="1200" height="380" fill="url(#tbg)"/>
+  <g filter="url(#tblur)">
+    <circle cx="120" cy="340" r="220" fill="url(#tgCyan)"/>
+    <circle cx="1080" cy="60" r="230" fill="url(#tgViolet)"/>
+  </g>
+  <rect width="1200" height="380" fill="url(#tscan)"/>
+
+  <!-- title bar -->
+  <rect width="1200" height="46" fill="#FFFFFF" fill-opacity="0.028"/>
+  <rect y="46" width="1200" height="1" fill="#FFFFFF" fill-opacity="0.07"/>
+  <circle cx="34" cy="23" r="5.5" fill="#FF5F57"/>
+  <circle cx="52" cy="23" r="5.5" fill="#FEBC2E"/>
+  <circle cx="70" cy="23" r="5.5" fill="#28C840"/>
+  <text x="96" y="27.5" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#7C8BA8">doreen88@dev — zsh</text>
+  <text x="1164" y="27.5" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#5B6B8C">zsh · UTF-8 · 80×24</text>
+
+  <!-- radar (static HUD, outside the typing loop) -->
+  <g>
+    <circle cx="1030" cy="205" r="78" fill="#0A1226" fill-opacity="0.55" stroke="#7DD3FC" stroke-opacity="0.16"/>
+    <circle cx="1030" cy="205" r="54" fill="none" stroke="#FFFFFF" stroke-opacity="0.09"/>
+    <circle cx="1030" cy="205" r="30" fill="none" stroke="#FFFFFF" stroke-opacity="0.07"/>
+    <path d="M 952 205 H 1108 M 1030 127 V 283" stroke="#FFFFFF" stroke-opacity="0.08"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 1030 205" to="360 1030 205" dur="5s" repeatCount="indefinite"/><path d="M 1030 205 L 1030 127 A 78 78 0 0 1 1085 150 Z" fill="url(#tsweep)"/></g>
+    <g opacity="0.8"><animateTransform attributeName="transform" type="rotate" from="0 1030 205" to="360 1030 205" dur="26s" repeatCount="indefinite"/><circle cx="1030" cy="205" r="88" fill="none" stroke="#7DD3FC" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="2 9"/></g>
+    <circle cx="1004" cy="180" r="2.6" fill="#F472B6" opacity="0.2"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.2s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="1056" cy="236" r="2.2" fill="#22D3EE" opacity="0.2"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.8s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="1042" cy="158" r="2" fill="#FCD34D" opacity="0.2"><animate attributeName="opacity" values="0.15;1;0.15" dur="3.1s" begin="2s" repeatCount="indefinite"/></circle><circle cx="986" cy="232" r="1.8" fill="#A78BFA" opacity="0.2"><animate attributeName="opacity" values="0.15;1;0.15" dur="2.5s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="205" r="3" fill="#22D3EE" filter="url(#tdot)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="1030" y="316" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" letter-spacing="2.2" fill="#64748B">SCANNING · 拾记账本</text>
+    <circle cx="934" cy="312.5" r="2.2" fill="#34D399"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- typing content -->
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.925;0.955;1" dur="21s" repeatCount="indefinite"/>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0038;0.0067;1" dur="21s" repeatCount="indefinite"/><text x="64" y="112" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#22D3EE">$</text><g clip-path="url(#tcl0)"><text x="86" y="112" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#F1F5FF">whoami</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.0714;0.0833;1" dur="21s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.0714;0.0833;1" dur="21s" repeatCount="indefinite"/><text x="64" y="142" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#CBD5F5"><tspan fill="#FCD34D">Doreen88</tspan><tspan fill="#CBD5F5"> · independent developer · 独立开发者</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.2133;0.2162;1" dur="21s" repeatCount="indefinite"/><text x="64" y="172" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#22D3EE">$</text><g clip-path="url(#tcl1)"><text x="86" y="172" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#F1F5FF">cat focus.txt</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.281;0.2929;1" dur="21s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.281;0.2929;1" dur="21s" repeatCount="indefinite"/><text x="64" y="202" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#CBD5F5"><tspan fill="#CBD5F5">正在构建 </tspan><tspan fill="#FCD34D">拾记账本</tspan><tspan fill="#CBD5F5"> — 个人 / 情侣 / 家庭，三种账本，一种从容。</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4229;0.4257;1" dur="21s" repeatCount="indefinite"/><text x="64" y="232" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#22D3EE">$</text><g clip-path="url(#tcl2)"><text x="86" y="232" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#F1F5FF">stack --list</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.4905;0.5024;1" dur="21s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.4905;0.5024;1" dur="21s" repeatCount="indefinite"/><text x="64" y="262" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#CBD5F5"><tspan fill="#7DD3FC">Node.js 22</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#A5F3FC">node:sqlite</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#C4B5FD">Single-file PWA</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#FDBA74">Java</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#F9A8D4">Front-end</tspan></text></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.6324;0.6352;1" dur="21s" repeatCount="indefinite"/><text x="64" y="292" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#22D3EE">$</text><g clip-path="url(#tcl3)"><text x="86" y="292" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" font-weight="600" fill="#F1F5FF">git log -1 --oneline</text></g></g><g opacity="0"><animate attributeName="opacity" values="0;0;1;1" keyTimes="0;0.7;0.7119;1" dur="21s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 6;0 0;0 0" keyTimes="0;0.7;0.7119;1" dur="21s" repeatCount="indefinite"/><text x="64" y="322" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15.5" fill="#CBD5F5"><tspan fill="#FBBF24">a1f9c2e</tspan><tspan fill="#CBD5F5"> feat: calm design, clean code, motion that feels just right</tspan></text></g>
+    <rect x="86" y="95" width="9" height="22" rx="2" fill="#22D3EE" filter="url(#tdot)">
+      <animate attributeName="x" values="86;86;142.1;142.1;86;207.55;207.55;86;198.2;198.2;86;273;273;64;64" keyTimes="0;0.0119;0.0643;0.219;0.2214;0.2738;0.4286;0.431;0.4833;0.6381;0.6405;0.6929;0.7119;0.7143;1" dur="21s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="95;95;95;95;155;155;155;215;215;215;275;275;275;335;335" keyTimes="0;0.0119;0.0643;0.219;0.2214;0.2738;0.4286;0.431;0.4833;0.6381;0.6405;0.6929;0.7119;0.7143;1" dur="21s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.05s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- moving scan bar -->
+  <rect x="0" y="46" width="1200" height="70" fill="url(#tscanbar)">
+    <animate attributeName="y" values="46;360" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <g fill="none" stroke="#7DD3FC" stroke-opacity="0.35" stroke-width="1.4" stroke-linecap="round">
+  <path d="M 16 38 V 28 A 12 12 0 0 1 28 16 H 38"/>
+  <path d="M 1162 16 H 1172 A 12 12 0 0 1 1184 28 V 38"/>
+  <path d="M 1184 342 V 352 A 12 12 0 0 1 1172 364 H 1162"/>
+  <path d="M 38 364 H 28 A 12 12 0 0 1 16 352 V 342"/>
+</g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="379" rx="27.5" stroke="url(#tframe)" stroke-width="1"/>
+<circle r="2.4" fill="#A5F3FC" filter="url(#tdot)"><animateMotion dur="8.5s" repeatCount="indefinite" path="M 28 0.8 H 1172 A 27.2 27.2 0 0 1 1199.2 28 V 352 A 27.2 27.2 0 0 1 1172 379.2 H 28 A 27.2 27.2 0 0 1 0.8 352 V 28 A 27.2 27.2 0 0 1 28 0.8 Z"/></circle>
+</svg>

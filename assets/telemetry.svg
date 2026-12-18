@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" fill="none">
+<defs>
+  <linearGradient id="tbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070C1A"/>
+    <stop offset="0.5" stop-color="#0B1226"/>
+    <stop offset="1" stop-color="#080D1E"/>
+  </linearGradient>
+  <linearGradient id="tborder" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.4"/>
+    <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity="0.38"/>
+  </linearGradient>
+  <radialGradient id="tglowA" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="tglowB" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#F472B6" stop-opacity="0.2"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="tblur2" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="50"/></filter>
+  <clipPath id="tframe2"><rect width="1200" height="190" rx="24"/></clipPath>
+  <linearGradient id="tg0" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#22D3EE"/>
+    <stop offset="1" stop-color="#3B82F6"/>
+  </linearGradient>
+  <linearGradient id="tn0" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#22D3EE"/>
+  </linearGradient>
+  <radialGradient id="ta0" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tg1" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#A78BFA"/>
+    <stop offset="1" stop-color="#8B5CF6"/>
+  </linearGradient>
+  <linearGradient id="tn1" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#A78BFA"/>
+  </linearGradient>
+  <radialGradient id="ta1" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tg2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FBBF24"/>
+    <stop offset="1" stop-color="#F59E0B"/>
+  </linearGradient>
+  <linearGradient id="tn2" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#FBBF24"/>
+  </linearGradient>
+  <radialGradient id="ta2" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FBBF24" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#FBBF24" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="tg3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F472B6"/>
+    <stop offset="1" stop-color="#EC4899"/>
+  </linearGradient>
+  <linearGradient id="tn3" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#F472B6"/>
+  </linearGradient>
+  <radialGradient id="ta3" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#F472B6" stop-opacity="0.28"/>
+    <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+<rect width="1200" height="190" rx="24" fill="url(#tbg)"/>
+<g clip-path="url(#tframe2)">
+  <g filter="url(#tblur2)"><circle cx="140" cy="180" r="180" fill="url(#tglowA)"/><circle cx="1080" cy="20" r="180" fill="url(#tglowB)"/></g>
+  <g>
+    <rect x="46" y="25" width="263" height="140" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="102" cy="95" r="70" fill="url(#ta0)" opacity="0.5"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 102 95" to="360 102 95" dur="22s" repeatCount="indefinite"/><circle cx="102" cy="95" r="37" fill="none" stroke="#22D3EE" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 7"/></g>
+    <circle cx="102" cy="95" r="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="5"/>
+    <circle cx="102" cy="95" r="28" fill="none" stroke="url(#tg0)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="175.93" transform="rotate(-90 102 95)">
+      <animate attributeName="stroke-dashoffset" values="175.93;175.93;21.11;21.11;175.93" keyTimes="0;0.05;0.3;0.9;1" dur="7s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="102" y="103.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="url(#tn0)">44</text>
+    <text x="148" y="75" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#22D3EE">COMMITS</text>
+    <text x="148" y="99" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#E8EEF9">提交记录</text>
+    <text x="148" y="121" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8FA0C0">since 2026.08</text>
+  </g>
+  <g>
+    <rect x="327" y="25" width="263" height="140" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="383" cy="95" r="70" fill="url(#ta1)" opacity="0.5"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 383 95" to="360 383 95" dur="22s" repeatCount="indefinite"/><circle cx="383" cy="95" r="37" fill="none" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 7"/></g>
+    <circle cx="383" cy="95" r="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="5"/>
+    <circle cx="383" cy="95" r="28" fill="none" stroke="url(#tg1)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="175.93" transform="rotate(-90 383 95)">
+      <animate attributeName="stroke-dashoffset" values="175.93;175.93;63.33;63.33;175.93" keyTimes="0;0.05;0.3;0.9;1" dur="7s" begin="0.45s" repeatCount="indefinite"/>
+    </circle>
+    <text x="383" y="103.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="url(#tn1)">2</text>
+    <text x="429" y="75" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#A78BFA">PUBLIC REPOS</text>
+    <text x="429" y="99" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#E8EEF9">公开仓库</text>
+    <text x="429" y="121" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8FA0C0">java-journey · profile</text>
+  </g>
+  <g>
+    <rect x="608" y="25" width="263" height="140" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="664" cy="95" r="70" fill="url(#ta2)" opacity="0.5"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 664 95" to="360 664 95" dur="22s" repeatCount="indefinite"/><circle cx="664" cy="95" r="37" fill="none" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 7"/></g>
+    <circle cx="664" cy="95" r="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="5"/>
+    <circle cx="664" cy="95" r="28" fill="none" stroke="url(#tg2)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="175.93" transform="rotate(-90 664 95)">
+      <animate attributeName="stroke-dashoffset" values="175.93;175.93;43.98;43.98;175.93" keyTimes="0;0.05;0.3;0.9;1" dur="7s" begin="0.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="664" y="103.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="url(#tn2)">3</text>
+    <text x="710" y="75" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#FBBF24">LEDGER MODES</text>
+    <text x="710" y="99" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#E8EEF9">账本场景</text>
+    <text x="710" y="121" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8FA0C0">个人 · 情侣 · 家庭</text>
+  </g>
+  <g>
+    <rect x="889" y="25" width="263" height="140" rx="20" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-opacity="0.10"/>
+    <circle cx="945" cy="95" r="70" fill="url(#ta3)" opacity="0.5"/>
+    <g><animateTransform attributeName="transform" type="rotate" from="0 945 95" to="360 945 95" dur="22s" repeatCount="indefinite"/><circle cx="945" cy="95" r="37" fill="none" stroke="#F472B6" stroke-opacity="0.38" stroke-width="1" stroke-dasharray="2 7"/></g>
+    <circle cx="945" cy="95" r="28" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="5"/>
+    <circle cx="945" cy="95" r="28" fill="none" stroke="url(#tg3)" stroke-width="5" stroke-linecap="round" stroke-dasharray="175.93" stroke-dashoffset="175.93" transform="rotate(-90 945 95)">
+      <animate attributeName="stroke-dashoffset" values="175.93;175.93;14.07;14.07;175.93" keyTimes="0;0.05;0.3;0.9;1" dur="7s" begin="1.35s" repeatCount="indefinite"/>
+    </circle>
+    <text x="945" y="103.5" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="url(#tn3)">1</text>
+    <text x="991" y="75" font-family="'JetBrains Mono','Cascadia Code','SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="1.6" fill="#F472B6">PWA FILE</text>
+    <text x="991" y="99" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#E8EEF9">单文件前端</text>
+    <text x="991" y="121" font-family="'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" font-size="11.5" fill="#8FA0C0">zero build step</text>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="189" rx="23.5" stroke="url(#tborder)"/>
+</svg>
